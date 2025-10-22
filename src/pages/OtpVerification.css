@@ -1,0 +1,208 @@
+.otp-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  padding: 1rem;
+}
+
+.otp-card {
+  width: 100%;
+  max-width: 28rem;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.otp-header {
+  text-align: center;
+  padding: 2rem;
+}
+
+.otp-icon-container {
+  margin: 0 auto 1rem;
+  background-color: #ebf8ff;
+  padding: 0.75rem;
+  border-radius: 50%;
+  width: 4rem;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.otp-icon {
+  height: 2rem;
+  width: 2rem;
+  color: #3182ce;
+}
+
+.otp-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+.otp-description {
+  color: #718096;
+  margin-top: 0.5rem;
+}
+
+.otp-form {
+  padding: 0 2rem 2rem;
+}
+
+.otp-inputs-container {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.otp-input-wrapper {
+  position: relative;
+}
+
+.otp-input {
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: 1.5rem;
+  text-align: center;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  outline: none;
+}
+
+.otp-input:focus {
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.2);
+}
+
+.otp-input-label {
+  position: absolute;
+  bottom: -1.5rem;
+  left: 0;
+  right: 0;
+  font-size: 0.75rem;
+  text-align: center;
+  color: #718096;
+}
+
+.otp-message {
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  text-align: center;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.otp-message.success {
+  background-color: #f0fff4;
+  color: #2f855a;
+}
+
+.otp-message.error {
+  background-color: #fed7d7;
+  color: #c53030;
+}
+
+.otp-resend-container {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #718096;
+  margin-bottom: 1.5rem;
+}
+
+.otp-resend-button {
+  font-weight: 500;
+  color: #3182ce;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-top: 0.25rem;
+}
+
+.otp-resend-button:hover:not(.disabled) {
+  color: #2c5282;
+  text-decoration: underline;
+}
+
+.otp-resend-button.disabled {
+  color: #a0aec0;
+  cursor: not-allowed;
+}
+
+.otp-button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.otp-submit-button,
+.otp-back-button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+}
+
+.otp-submit-button {
+  background-color: #3182ce;
+  color: white;
+}
+
+.otp-submit-button:hover:not(.disabled) {
+  background-color: #2c5282;
+}
+
+.otp-submit-button.disabled {
+  background-color: #90cdf4;
+  cursor: not-allowed;
+}
+
+.otp-back-button {
+  background-color: #f7fafc;
+  color: #4a5568;
+}
+
+.otp-back-button:hover {
+  background-color: #edf2f7;
+}
+
+.otp-button-icon {
+  height: 1rem;
+  width: 1rem;
+  margin-right: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .otp-inputs-container {
+    gap: 0.5rem;
+  }
+  
+  .otp-input {
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.25rem;
+  }
+  
+  .otp-header {
+    padding: 1.5rem;
+  }
+  
+  .otp-form {
+    padding: 0 1.5rem 1.5rem;
+  }
+}
